@@ -1,0 +1,23 @@
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Dados brutos (creditcard.csv ultrapassa 100 MB — carregado direto via URL)
+*.csv
+*.parquet
+data/
+
+# Cache Python e Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Segredos e variáveis de ambiente
+.env
+.env.*
+
+# Logs e arquivos do sistema
+*.log
+.DS_Store
+Thumbs.db
